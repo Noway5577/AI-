@@ -1,5 +1,5 @@
 fastapi
 uvicorn
-openai
+groq
 jinja2
 python-multipart
